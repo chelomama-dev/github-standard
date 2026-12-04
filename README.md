@@ -176,14 +176,17 @@ Si un secreto llega a subirse: **rótalo primero** (revocar en el proveedor), li
 
 ### Estado de mis repos
 
+La regla de auto-triage de Dependabot (✋) se crea a mano en cada repo.
+
 | Repo | Visibilidad | Estándar aplicado |
 |---|---|---|
-| yuzuy | pública | ✅ 2026-12-04 (falta la regla de auto-triage ✋) |
-| portfolio | pública | ☐ |
-| peary | pública | ☐ |
-| plumy | pública | ☐ |
-| finances-hub | pública | ☐ |
+| yuzuy | pública | ✅ 2026-12-04 |
+| portfolio | pública | ✅ 2026-12-04 |
+| peary | pública | ✅ 2026-12-04 |
+| plumy | pública | ✅ 2026-12-04 |
+| finances-hub | pública | ✅ 2026-12-04 |
 | AppClientesEstadistica | pública | ☐ |
+| github-standard | pública | ✅ 2026-12-04 (sin CI) |
 
 ---
 
